@@ -2,6 +2,6 @@
   "schema_version": 1,
   "loan_offers_enabled": true,
   "crb_enabled": true,
-  "licensed_providers_enabled": true,
-  "government_loans_enabled": true
+  "licensed_providers_enabled": false,
+  "government_loans_enabled": false
 }
